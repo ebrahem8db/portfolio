@@ -30,13 +30,13 @@ Pushing to `main` builds and publishes through the existing GitHub Actions workf
 
 ## Editing content and adding projects: the dashboard
 
-Open `/admin.html` on the live site (or `http://localhost:5173/admin.html` while `npm run dev` is running).
+Open https://ebrahemdb.me/admin.html (or `http://localhost:5173/admin.html` while `npm run dev` is running).
 Everything editable is there: projects, contact details, and every text in English and Arabic.
 
 Pressing **Save to site** commits `src/content.json` to this repository through the GitHub API.
 That push starts the existing GitHub Actions workflow, which rebuilds and republishes the site.
 
-It needs a GitHub token, made once:
+It needs a GitHub token, made once. The dashboard's “How to make the token” has a link that opens GitHub with the form filled in; only the repository has to be picked by hand:
 
 1. GitHub, Settings, Developer settings, Personal access tokens, Fine-grained tokens, Generate new token.
 2. Repository access: only this repository.
@@ -57,3 +57,8 @@ are the `BODIES` list at the top of `space.js`.
 
 Add to the URL: `?tier=low`, `?tier=mid` or `?tier=high` to force a quality level,
 `?plain` to see the no-WebGL fallback page.
+
+## Domain
+
+`public/CNAME` holds `ebrahemdb.me`. It is copied into every build, so each deploy keeps the custom domain.
+DNS (at the registrar): four A records for the apex to 185.199.108.153–111.153, and `www` as a CNAME to `ebrahem8db.github.io`.

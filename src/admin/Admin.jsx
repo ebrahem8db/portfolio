@@ -7,6 +7,10 @@ import { REPO_DEFAULTS, loadContent, saveContent } from './github.js'
 const SKILLS = [['web', 'Web'], ['mobile', 'Mobile'], ['backend', 'Backend'], ['games', 'Games and 3D'], ['hardware', 'Hardware'], ['teaching', 'Teaching']]
 const SECTIONS = [['projects', 'Projects'], ['contact', 'Contact'], ['hero', 'First screen'], ['star', 'About me'], ['skills', 'Skills'], ['comet', 'Certificates'], ['more', 'Other texts']]
 const clone = (x) => JSON.parse(JSON.stringify(x))
+// GitHub's template link for a fine-grained token: everything but the repository choice is filled in
+const tokenUrl = (cfg) => 'https://github.com/settings/personal-access-tokens/new?' + new URLSearchParams({
+  name: `${cfg.repo} dashboard`, description: `Lets the site dashboard save ${cfg.path}`, target_name: cfg.owner, expires_in: '366', contents: 'write',
+})
 const store = {
   get(k) { try { return localStorage.getItem(k) } catch { return null } },
   set(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v) } catch { /* private mode */ } },
@@ -189,10 +193,9 @@ export default function Admin() {
         <details>
           <summary>How to make the token (once)</summary>
           <ol>
-            <li>On GitHub: Settings, then Developer settings, then Personal access tokens, then Fine-grained tokens, then Generate new token.</li>
-            <li>Repository access: “Only select repositories”, and pick <strong>{cfg.repo}</strong>.</li>
-            <li>Permissions: Repository permissions, then <strong>Contents: Read and write</strong>. Nothing else.</li>
-            <li>Generate, copy the token and paste it above.</li>
+            <li><a href={tokenUrl(cfg)} target="_blank" rel="noreferrer">Open GitHub with the token form filled in</a>. Name, one-year expiry and <strong>Contents: Read and write</strong> are already set.</li>
+            <li>Under Repository access, choose “Only select repositories” and pick <strong>{cfg.repo}</strong>. GitHub does not let a link pre-select this.</li>
+            <li>Press Generate token, copy it and paste it above.</li>
           </ol>
           <p>The token only ever goes from this browser to api.github.com. If you tick “Remember”, it is kept in this browser’s storage on this device; use “Forget token” on a shared computer.</p>
         </details>
