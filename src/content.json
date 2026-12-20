@@ -1,0 +1,246 @@
+{
+  "contact": {
+    "phone": "+963 988 643 661",
+    "instagram": "ebrahem.db",
+    "email": ""
+  },
+  "projects": [],
+  "en": {
+    "hero": {
+      "name": [
+        "Ebrahem",
+        "Al-Diab"
+      ],
+      "line": "Information Engineering student. I build software, fix the machines it runs on, and teach children to code."
+    },
+    "worlds": {
+      "star": {
+        "title": "About me",
+        "text": "I’m in my second year of Information Engineering at Al-Jazeera Private University in Syria. Everything orbiting this star is something I’ve learned to build, fix or teach.",
+        "facts": [
+          [
+            "Studying",
+            "Information Engineering, Al-Jazeera Private University. Enrolled 2024."
+          ],
+          [
+            "Volunteering",
+            "One year with the Hazihi Hayati voluntary group, Rif Damascus team."
+          ],
+          [
+            "How I work",
+            "I learn fast, I don’t need chasing, and I say clearly where things stand."
+          ]
+        ]
+      },
+      "web": {
+        "title": "Websites and web apps",
+        "text": "Interfaces designed first, then built. From a single page to a full web application, with the UI and UX work included.",
+        "tools": [
+          "React",
+          "Next.js",
+          "JavaScript",
+          "TypeScript",
+          "Tailwind CSS",
+          "HTML",
+          "CSS"
+        ]
+      },
+      "mobile": {
+        "title": "Mobile apps",
+        "text": "Android apps in Kotlin and Java, and cross-platform apps in Dart. The two moons are the two languages I reach for first.",
+        "tools": [
+          "Kotlin",
+          "Java",
+          "Dart",
+          "React Native",
+          "Android Studio"
+        ]
+      },
+      "backend": {
+        "title": "Backend",
+        "text": "The part nobody sees: servers, databases and the APIs between them. Like these satellites, they keep everything talking.",
+        "tools": [
+          "Node.js",
+          "Python",
+          "APIs",
+          "MongoDB",
+          "Firebase"
+        ]
+      },
+      "games": {
+        "title": "Games and 3D",
+        "text": "Small games on the Canvas API, and 3D scenes in Three.js and WebGL. This whole journey is one of them, and the snake circling this planet is one you can play.",
+        "tools": [
+          "Three.js",
+          "WebGL",
+          "Canvas API",
+          "C++"
+        ]
+      },
+      "hardware": {
+        "title": "Hardware",
+        "text": "I assemble PCs, find what’s wrong with them, and keep them running. Knowing the machine makes me a better programmer.",
+        "tools": [
+          "PC assembly",
+          "Troubleshooting",
+          "Maintenance"
+        ]
+      },
+      "teaching": {
+        "title": "Teaching",
+        "text": "I teach children their first programming language, C++, and run programming courses for beginners. If I can explain an idea to a child, I really understand it.",
+        "tools": [
+          "C++ for children",
+          "Programming for beginners"
+        ]
+      },
+      "comet": {
+        "title": "Certificates",
+        "text": "They pass through, and each one leaves something behind.",
+        "list": [
+          "Google IT Support Professional Certificate (Coursera)",
+          "C++ Programming Fundamentals",
+          "Dart Programming Language",
+          "Kotlin for Android Development",
+          "Computer Hardware and Maintenance"
+        ]
+      },
+      "proto": {
+        "title": "Still forming",
+        "text": "The next world isn’t finished. Every project adds mass to it, and yours could be the next piece."
+      },
+      "projects": {
+        "title": "Projects",
+        "text": "Things I’ve built. Each sheet is one of them."
+      }
+    },
+    "dawn": {
+      "title": "Let’s build your project",
+      "text": "Tell me what you have in mind. I’m in Syria and work remotely with people anywhere."
+    },
+    "note": [
+      "Let’s build",
+      "your project.",
+      "— Ebrahem"
+    ]
+  },
+  "ar": {
+    "hero": {
+      "name": [
+        "إبراهيم",
+        "الذياب"
+      ],
+      "line": "طالب هندسة معلومات. أبني البرمجيات، وأصلح الأجهزة التي تعمل عليها، وأعلّم الأطفال البرمجة."
+    },
+    "worlds": {
+      "star": {
+        "title": "عنّي",
+        "text": "أنا في السنة الثانية من هندسة المعلومات في جامعة الجزيرة الخاصة في سوريا. كل ما يدور حول هذا النجم شيء تعلّمت أن أبنيه أو أصلحه أو أعلّمه.",
+        "facts": [
+          [
+            "الدراسة",
+            "هندسة المعلومات، جامعة الجزيرة الخاصة. التحقت عام 2024."
+          ],
+          [
+            "التطوع",
+            "سنة مع مجموعة «هذه حياتي» التطوعية، فريق ريف دمشق."
+          ],
+          [
+            "أسلوبي",
+            "أتعلّم بسرعة، ولا أحتاج إلى من يتابعني، وأقول بوضوح أين وصل العمل."
+          ]
+        ]
+      },
+      "web": {
+        "title": "مواقع وتطبيقات ويب",
+        "text": "واجهات تُصمَّم أولاً ثم تُبنى. من صفحة واحدة إلى تطبيق ويب كامل، مع تصميم الواجهة وتجربة الاستخدام.",
+        "tools": [
+          "React",
+          "Next.js",
+          "JavaScript",
+          "TypeScript",
+          "Tailwind CSS",
+          "HTML",
+          "CSS"
+        ]
+      },
+      "mobile": {
+        "title": "تطبيقات الموبايل",
+        "text": "تطبيقات Android بلغتي Kotlin و Java، وتطبيقات متعددة المنصات بلغة Dart. القمران هما اللغتان اللتان أبدأ بهما.",
+        "tools": [
+          "Kotlin",
+          "Java",
+          "Dart",
+          "React Native",
+          "Android Studio"
+        ]
+      },
+      "backend": {
+        "title": "الـ Backend",
+        "text": "الجزء الذي لا يراه أحد: الخوادم وقواعد البيانات والـ APIs التي تربط بينها. مثل هذه الأقمار الصناعية، هي ما يُبقي كل شيء على اتصال.",
+        "tools": [
+          "Node.js",
+          "Python",
+          "APIs",
+          "MongoDB",
+          "Firebase"
+        ]
+      },
+      "games": {
+        "title": "ألعاب وثلاثي الأبعاد",
+        "text": "ألعاب صغيرة بـ Canvas API، ومشاهد ثلاثية الأبعاد بـ Three.js و WebGL. هذه الرحلة كلها واحدة منها، والأفعى التي تدور حول هذا الكوكب يمكنك أن تلعبها.",
+        "tools": [
+          "Three.js",
+          "WebGL",
+          "Canvas API",
+          "C++"
+        ]
+      },
+      "hardware": {
+        "title": "الهاردوير",
+        "text": "أجمّع الحواسيب، وأكتشف أعطالها، وأُبقيها تعمل. معرفة الآلة تجعلني مبرمجاً أفضل.",
+        "tools": [
+          "تجميع الحواسيب",
+          "تحرّي الأعطال",
+          "الصيانة"
+        ]
+      },
+      "teaching": {
+        "title": "التعليم",
+        "text": "أعلّم الأطفال لغتهم البرمجية الأولى، C++، وأقدّم دورات برمجة للمبتدئين. إذا استطعت أن أشرح الفكرة لطفل، فأنا أفهمها حقاً.",
+        "tools": [
+          "C++ للأطفال",
+          "البرمجة للمبتدئين"
+        ]
+      },
+      "comet": {
+        "title": "الشهادات",
+        "text": "تمرّ، وكل واحدة تترك شيئاً خلفها.",
+        "list": [
+          "Google IT Support Professional Certificate (Coursera)",
+          "أساسيات برمجة C++",
+          "لغة برمجة Dart",
+          "Kotlin لتطوير Android",
+          "صيانة أجهزة الحاسوب"
+        ]
+      },
+      "proto": {
+        "title": "ما زال يتشكّل",
+        "text": "العالم القادم لم يكتمل بعد. كل مشروع يضيف إليه كتلة، وقد يكون مشروعك القطعة التالية."
+      },
+      "projects": {
+        "title": "المشاريع",
+        "text": "أشياء بنيتها. كل ورقة واحد منها."
+      }
+    },
+    "dawn": {
+      "title": "لنبنِ مشروعك",
+      "text": "أخبرني بما تفكّر فيه. أنا في سوريا وأعمل عن بُعد مع أي مكان."
+    },
+    "note": [
+      "لنبنِ",
+      "مشروعك معاً.",
+      "إبراهيم"
+    ]
+  }
+}
