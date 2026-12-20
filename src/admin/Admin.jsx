@@ -95,7 +95,7 @@ export default function Admin() {
     try {
       const out = await saveContent(cfg, token.trim(), data, sha, 'Update site content from the dashboard')
       setSha(out.sha); setSaved(JSON.stringify(data))
-      setNotice({ kind: 'ok', text: 'Saved to GitHub. The site rebuilds itself now; the change appears once that build finishes.', link: out.commitUrl })
+      setNotice({ kind: 'ok', text: 'Saved to GitHub. The site takes about 2 minutes to rebuild. After that, reload the site with Ctrl+F5 (on a phone, close and reopen the tab); a normal reload can show the old version for up to 10 more minutes.', link: out.commitUrl })
     } catch (err) { setNotice({ kind: 'error', text: err.message }) }
     setBusy('')
   }
