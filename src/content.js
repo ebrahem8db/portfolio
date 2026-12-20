@@ -87,7 +87,11 @@ const SAMPLES = [1, 2, 3, 4, 5, 6].map((n) => ({
   ar: { title: `مشروع تجريبي ${n}`, text: 'مدخل تجريبي. المشاريع الحقيقية تُضاف من لوحة التحكم.' },
 }))
 
-export const PROJECTS = import.meta.env?.VITE_DEMO ? SAMPLES : (data.projects || []).filter((p) => p?.en?.title || p?.ar?.title)
+// only plain web links are allowed, so a "javascript:" link in the content file can never run code on the site
+const safeHref = (h) => (typeof h === 'string' && /^https?:\/\/[^\s]+$/i.test(h.trim()) ? h.trim() : '')
+
+export const PROJECTS = (import.meta.env?.VITE_DEMO ? SAMPLES : (data.projects || []).filter((p) => p?.en?.title || p?.ar?.title))
+  .map((p) => ({ ...p, href: safeHref(p.href) }))
 export const HAS_PROJECTS = PROJECTS.length > 0
 
 const digits = (data.contact.phone || '').replace(/[^\d+]/g, '')
@@ -95,7 +99,7 @@ export const CONTACT = {
   phone: data.contact.phone || '',
   phoneHref: digits ? `tel:${digits}` : '',
   instagram: (data.contact.instagram || '').replace(/^@/, ''),
-  instagramHref: data.contact.instagram ? `https://www.instagram.com/${data.contact.instagram.replace(/^@/, '')}` : '',
+  instagramHref: data.contact.instagram ? `https://www.instagram.com/${encodeURIComponent(data.contact.instagram.replace(/^@/, ''))}` : '',
   email: data.contact.email || '',
 }
 
