@@ -112,9 +112,9 @@ a { color: inherit; }
 .site:not(.is-plain) .panel-dawn { text-shadow: none; }
 .panel-dawn .lead { color: #1d2547; }
 .contact { margin-top: 1.25rem; display: grid; gap: 0.2rem; }
-.contact li { display: grid; grid-template-columns: 6.2rem 1fr; align-items: baseline; gap: 0.75rem; padding: 0.55rem 0; border-top: 1px solid rgba(29, 37, 71, 0.18); }
+.contact li { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); align-items: baseline; gap: 0.75rem; padding: 0.55rem 0; border-top: 1px solid rgba(29, 37, 71, 0.18); }
 .contact span { font-size: 0.875rem; color: rgba(29, 37, 71, 0.7); }
-.contact a { font-weight: 600; font-size: 1.125rem; text-decoration-thickness: 1px; text-underline-offset: 0.2em; justify-self: start; }
+.contact a { font-weight: 600; font-size: 1.125rem; text-decoration-thickness: 1px; text-underline-offset: 0.2em; justify-self: start; max-width: 100%; overflow-wrap: anywhere; }
 .contact a:hover { color: #a83a26; }
 .rights { margin-top: 1.25rem; font-size: 0.8125rem; color: rgba(29, 37, 71, 0.6); }
 
@@ -130,19 +130,19 @@ a { color: inherit; }
 .moon-label::before { content: ''; position: absolute; left: 6px; top: -7px; width: 16px; height: 1px; background: var(--phosphor); transform: rotate(-50deg); transform-origin: left center; }
 
 /* ---------- route map ---------- */
-.route { position: fixed; z-index: 20; left: 50%; bottom: clamp(1rem, 3vh, 1.75rem); width: min(46rem, calc(100vw - 2 * var(--pad))); height: 2.75rem; transform: translateX(-50%); direction: ltr; --f: 0; }
+.route { position: fixed; z-index: 20; left: 50%; bottom: clamp(1.6rem, 4vh, 2.4rem); width: min(46rem, calc(100vw - 2 * var(--pad))); height: 2.75rem; transform: translateX(-50%); direction: ltr; --f: 0; }
 .route-line { position: absolute; left: 0; right: 0; top: 0.6rem; height: 1px; background: linear-gradient(90deg, rgba(239, 230, 210, 0.55) calc(var(--f) * 100%), rgba(239, 230, 210, 0.2) calc(var(--f) * 100%)); }
 .route-ship { position: absolute; top: 0.6rem; left: calc(var(--f) * 100%); width: 0; height: 0; margin: -11px 0 0 -5px; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 7px solid var(--lamp); }
 .route ol { position: absolute; inset: 0; }
 .route li { position: absolute; top: 0; left: calc(var(--i) * 100%); }
 .stop { position: absolute; left: -1.375rem; top: -0.775rem; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; }
-.stop .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--paper); opacity: 0.55; transition: transform 0.25s, opacity 0.25s, background 0.25s; }
+.stop .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--paper); opacity: 0.55; transition: transform 0.25s, opacity 0.25s, background 0.25s; }
 .stop-star .dot { width: 11px; height: 11px; background: var(--lamp); opacity: 0.9; }
 .stop-hero .dot, .stop-dawn .dot { border-radius: 1px; }
 .stop-comet .dot { width: 5px; height: 5px; }
 .stop.is-on .dot { opacity: 1; background: var(--phosphor); transform: scale(1.5); }
 .stop-star.is-on .dot { background: var(--lamp); }
-.stop-name { position: absolute; top: 2rem; left: 50%; transform: translateX(-50%); font-size: 0.75rem; white-space: nowrap; color: var(--paper); opacity: 0; transition: opacity 0.25s; text-shadow: 0 1px 10px rgba(5, 8, 18, 0.95); pointer-events: none; }
+.stop-name { position: absolute; top: 2rem; left: 50%; transform: translateX(-50%); font-size: 0.9375rem; font-weight: 500; letter-spacing: 0.01em; white-space: nowrap; color: var(--paper); opacity: 0; transition: opacity 0.25s; text-shadow: 0 1px 10px rgba(5, 8, 18, 0.95); pointer-events: none; }
 [lang='ar'] .stop-name { font-family: 'IBM Plex Sans Arabic', sans-serif; }
 .stop.is-on .stop-name, .stop:hover .stop-name, .stop:focus-visible .stop-name { opacity: 1; }
 .route:has(.stop:hover) .stop.is-on:not(:hover) .stop-name { opacity: 0; }
@@ -177,9 +177,15 @@ a { color: inherit; }
   .btn { margin-top: 1rem; }
   .panel-hero { bottom: 5.25rem; }
   .panel-dawn { top: auto; left: var(--pad); right: var(--pad); bottom: 4.5rem; margin: 0; width: auto; padding: 1.4rem 1.4rem 1.1rem; }
+  .contact li { grid-template-columns: 4.6rem minmax(0, 1fr); gap: 0.6rem; }
+  .contact a { font-size: 1rem; }
   .route { width: calc(100vw - 2 * var(--pad)); bottom: 0.6rem; }
   .stop-name { display: none; }
   .moon-label { font-size: 0.6875rem; }
+}
+@media (max-width: 400px) {
+  .contact li { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; padding: 0.45rem 0; }
+  .contact span { font-size: 0.8125rem; }
 }
 @media (max-height: 620px) and (orientation: landscape) {
   .panel-world { margin-top: -9rem; }
